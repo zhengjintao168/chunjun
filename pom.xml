@@ -298,17 +298,16 @@
             <id>tbds-repos</id>
             <repositories>
                 <repository>
-                    <id>tbds_public</id>
-                    <name>tbds_public_repository</name>
-                    <url>https://tbdsrepo.cloud.tencent.com/repository/tbds/</url>
-                    <releases>
-                        <enabled>true</enabled>
-                        <updatePolicy>daily</updatePolicy>
-                    </releases>
+                    <id>tbds</id>
+                    <url>https://tbdsrepo.cloud.tencent.com/repository/maven-public/</url>
                     <snapshots>
                         <enabled>true</enabled>
-                        <updatePolicy>daily</updatePolicy>
+                        <updatePolicy>always</updatePolicy>
                     </snapshots>
+                    <releases>
+                        <enabled>true</enabled>
+                        <updatePolicy>always</updatePolicy>
+                    </releases>
                 </repository>
             </repositories>
             <activation>
