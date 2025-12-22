@@ -98,7 +98,7 @@ public class StarrocksReader extends BaseDataReader {
         TableSchema.Builder b = TableSchema.builder();
 
         for (int i = 0; i < names.size(); i++) {
-            String cn = names.get(i).toLowerCase();
+            String cn = names.get(i);   //.toLowerCase();
             DataType dt = datatypes.get(i);
             if (dt == null) {
                 LOG.info("Unknown precision & scale decimal type encountered -> col:`{}`.", cn);
