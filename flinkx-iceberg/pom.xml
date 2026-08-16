@@ -38,7 +38,6 @@
             <groupId>org.apache.iceberg</groupId>
             <artifactId>iceberg-flink-runtime-1.16</artifactId>
             <version>1.5.2</version>
-            <scope>provided</scope>
         </dependency>
 
         <dependency>
